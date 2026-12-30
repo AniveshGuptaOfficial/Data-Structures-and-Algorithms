@@ -1,0 +1,24 @@
+{
+  "java.project.sourcePaths": [
+    "DAA/Approximation",
+    "DAA/Backtracking",
+    "DAA/BranchAndBound",
+    "DAA/DivideAndConquer",
+    "DAA/DynamicProgramming",
+    "DAA/Geometric",
+    "DAA/Graph",
+    "DAA/Greedy",
+    "DAA/Randomized",
+    "DAA/StringMatching",
+    "DSA/Graph",
+    "DSA/Hashing",
+    "DSA/Heap",
+    "DSA/LinkedList",
+    "DSA/Queue",
+    "DSA/Searching",
+    "DSA/Sorting",
+    "DSA/Stack",
+    "DSA/Toh",
+    "DSA/Tree"
+  ]
+}
